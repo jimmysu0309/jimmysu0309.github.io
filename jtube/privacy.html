@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JTube 隱私權政策</title>
+  <meta name="description" content="JTube 隱私權政策：JTube 不收集、不上傳任何使用者資料。">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>JTube 隱私權政策</h1>
+    <p class="lead">簡單說：JTube 沒有自己的伺服器，不收集、不上傳、不分享任何使用者資料。</p>
+  </header>
+
+  <h2>JTube 不收集的資料</h2>
+  <p>JTube 的開發者不會收到你的任何資料：沒有帳號系統、沒有使用分析、沒有廣告、沒有當機回報，也沒有任何傳到開發者的網路連線。</p>
+
+  <h2>存在你裝置上的資料</h2>
+  <ul>
+    <li><strong>Google 登入憑證</strong>：存在 Apple TV 的鑰匙圈（Keychain），只用來代表你呼叫 YouTube Data API，不會離開這台裝置。</li>
+    <li><strong>Gemini API key</strong>：由你自己輸入，存在 Apple TV 的鑰匙圈，只用來呼叫 Google Gemini 翻譯字幕。</li>
+    <li><strong>播放歷史、續播位置、已觀賞、忽略的影片、最愛頻道</strong>：存在 Apple TV；若你開啟「iCloud 同步」，會同步到你自己的 iCloud 帳號（由 Apple 保管，開發者無法存取）。</li>
+    <li><strong>字幕與標題的譯文快取、翻譯用量紀錄</strong>：只存在 Apple TV。</li>
+  </ul>
+
+  <h2>直接連線的第三方服務</h2>
+  <p>JTube 由你的 Apple TV 直接連線到下列服務，資料不經過開發者：</p>
+  <ul>
+    <li><strong>YouTube／Google</strong>：Google 登入、YouTube Data API（訂閱、播放清單、搜尋、按讚、管理 JTube 播放清單）、影片內容與縮圖。適用 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a> 與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</li>
+    <li><strong>Google Gemini API</strong>：影片字幕與影片標題的原文會送到 Gemini 翻譯，使用你自己的 API key，適用 Google 的 Gemini API 條款。</li>
+    <li><strong>open.er-api.com</strong>：取得美元對新台幣匯率，用來顯示翻譯費用；只送出匯率查詢，不含任何個人資料。</li>
+  </ul>
+
+  <div class="card">
+    <p>JTube 使用從 Google API 取得的資訊時，會遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括其中的「有限使用」規定。從 Google API 取得的資料只用來在 app 內顯示與操作，不會轉移給任何人，也不會用於廣告。</p>
+  </div>
+
+  <h2>撤銷授權與刪除資料</h2>
+  <ul>
+    <li>在 JTube「設定」按「登出」，會刪除裝置上的 Google 登入憑證。</li>
+    <li>也可以隨時到 <a href="https://myaccount.google.com/permissions">Google 帳戶的第三方存取權</a> 撤銷 JTube 的授權。</li>
+    <li>刪除 JTube app 會一併刪除存在 Apple TV 上的所有資料；iCloud 上的同步資料可在「設定」關閉同步，或從 iCloud 設定刪除。</li>
+  </ul>
+
+  <h2>政策變更</h2>
+  <p>這份政策若有變更，會更新本頁並修改下方的日期。</p>
+
+  <nav>
+    <a href="./">回到 JTube</a>
+    <a href="https://x.com/jimmy_su">聯絡作者（X：@jimmy_su）</a>
+  </nav>
+  <footer>最後更新：2026-11-30</footer>
+</main>
+</body>
+</html>
