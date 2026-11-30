@@ -1,57 +1,81 @@
 <!doctype html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" data-title-zh="JTube 隱私權政策" data-title-en="JTube Privacy Policy">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JTube 隱私權政策</title>
-  <meta name="description" content="JTube 隱私權政策：JTube 不收集、不上傳任何使用者資料。">
+  <meta name="description" content="JTube 隱私權政策：JTube 不收集、不上傳任何使用者資料。JTube Privacy Policy: JTube does not collect or upload any user data.">
   <link rel="stylesheet" href="../style.css">
+  <script src="../lang.js"></script>
 </head>
 <body>
 <main>
+  <div class="topbar"><button id="lang-toggle" type="button">English</button></div>
+
   <header>
-    <h1>JTube 隱私權政策</h1>
-    <p class="lead">簡單說：JTube 沒有自己的伺服器，不收集、不上傳、不分享任何使用者資料。</p>
+    <h1><span class="zh">JTube 隱私權政策</span><span class="en">JTube Privacy Policy</span></h1>
+    <p class="lead zh">簡單說：JTube 沒有自己的伺服器，不收集、不上傳、不分享任何使用者資料。</p>
+    <p class="lead en">In short: JTube has no servers of its own and does not collect, upload or share any user data.</p>
   </header>
 
-  <h2>JTube 不收集的資料</h2>
-  <p>JTube 的開發者不會收到你的任何資料：沒有帳號系統、沒有使用分析、沒有廣告、沒有當機回報，也沒有任何傳到開發者的網路連線。</p>
+  <h2><span class="zh">JTube 不收集的資料</span><span class="en">What JTube does not collect</span></h2>
+  <p class="zh">JTube 的開發者不會收到你的任何資料：沒有帳號系統、沒有使用分析、沒有廣告、沒有當機回報，也沒有任何傳到開發者的網路連線。</p>
+  <p class="en">The developer of JTube receives none of your data. There are no accounts, no analytics, no ads, no crash reporting, and no network connections to the developer.</p>
 
-  <h2>存在你裝置上的資料</h2>
-  <ul>
+  <h2><span class="zh">存在你裝置上的資料</span><span class="en">Data stored on your device</span></h2>
+  <ul class="zh">
     <li><strong>Google 登入憑證</strong>：存在 Apple TV 的鑰匙圈（Keychain），只用來代表你呼叫 YouTube Data API，不會離開這台裝置。</li>
     <li><strong>Gemini API key</strong>：由你自己輸入，存在 Apple TV 的鑰匙圈，只用來呼叫 Google Gemini 翻譯字幕。</li>
     <li><strong>播放歷史、續播位置、已觀賞、忽略的影片、最愛頻道</strong>：存在 Apple TV；若你開啟「iCloud 同步」，會同步到你自己的 iCloud 帳號（由 Apple 保管，開發者無法存取）。</li>
     <li><strong>字幕與標題的譯文快取、翻譯用量紀錄</strong>：只存在 Apple TV。</li>
   </ul>
+  <ul class="en">
+    <li><strong>Google sign-in credentials</strong>: stored in the Apple TV Keychain and used only to call the YouTube Data API on your behalf. They never leave the device.</li>
+    <li><strong>Gemini API key</strong>: entered by you, stored in the Apple TV Keychain, and used only to call Google Gemini to translate subtitles.</li>
+    <li><strong>Watch history, resume positions, watched and ignored videos, favorite channels</strong>: stored on the Apple TV. If you turn on “iCloud Sync”, they are synced to your own iCloud account (held by Apple; the developer has no access).</li>
+    <li><strong>Translation cache for subtitles and titles, translation usage log</strong>: stored only on the Apple TV.</li>
+  </ul>
 
-  <h2>直接連線的第三方服務</h2>
-  <p>JTube 由你的 Apple TV 直接連線到下列服務，資料不經過開發者：</p>
-  <ul>
+  <h2><span class="zh">直接連線的第三方服務</span><span class="en">Third-party services JTube connects to</span></h2>
+  <p class="zh">JTube 由你的 Apple TV 直接連線到下列服務，資料不經過開發者：</p>
+  <p class="en">Your Apple TV connects directly to the following services. No data passes through the developer.</p>
+  <ul class="zh">
     <li><strong>YouTube／Google</strong>：Google 登入、YouTube Data API（訂閱、播放清單、搜尋、按讚、管理 JTube 播放清單）、影片內容與縮圖。適用 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a> 與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</li>
     <li><strong>Google Gemini API</strong>：影片字幕與影片標題的原文會送到 Gemini 翻譯，使用你自己的 API key，適用 Google 的 Gemini API 條款。</li>
     <li><strong>open.er-api.com</strong>：取得美元對新台幣匯率，用來顯示翻譯費用；只送出匯率查詢，不含任何個人資料。</li>
   </ul>
+  <ul class="en">
+    <li><strong>YouTube / Google</strong>: Google Sign-In, the YouTube Data API (subscriptions, playlists, search, likes, managing the JTube playlist), and video content and thumbnails. Subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+    <li><strong>Google Gemini API</strong>: the original text of subtitles and video titles is sent to Gemini for translation using your own API key, subject to Google’s Gemini API terms.</li>
+    <li><strong>open.er-api.com</strong>: fetches the USD-to-TWD exchange rate to display translation costs. Only the rate query is sent, with no personal data.</li>
+  </ul>
 
   <div class="card">
-    <p>JTube 使用從 Google API 取得的資訊時，會遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括其中的「有限使用」規定。從 Google API 取得的資料只用來在 app 內顯示與操作，不會轉移給任何人，也不會用於廣告。</p>
+    <p class="zh">JTube 使用從 Google API 取得的資訊時，會遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括其中的「有限使用」規定。從 Google API 取得的資料只用來在 app 內顯示與操作，不會轉移給任何人，也不會用於廣告。</p>
+    <p class="en">JTube’s use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Data from Google APIs is used only to display and act on it within the app; it is never transferred to anyone or used for advertising.</p>
   </div>
 
-  <h2>撤銷授權與刪除資料</h2>
-  <ul>
+  <h2><span class="zh">撤銷授權與刪除資料</span><span class="en">Revoking access and deleting data</span></h2>
+  <ul class="zh">
     <li>在 JTube「設定」按「登出」，會刪除裝置上的 Google 登入憑證。</li>
     <li>也可以隨時到 <a href="https://myaccount.google.com/permissions">Google 帳戶的第三方存取權</a> 撤銷 JTube 的授權。</li>
     <li>刪除 JTube app 會一併刪除存在 Apple TV 上的所有資料；iCloud 上的同步資料可在「設定」關閉同步，或從 iCloud 設定刪除。</li>
   </ul>
+  <ul class="en">
+    <li>Choosing “Sign Out” in JTube Settings deletes the Google sign-in credentials from the device.</li>
+    <li>You can revoke JTube’s access at any time from <a href="https://myaccount.google.com/permissions">third-party access in your Google Account</a>.</li>
+    <li>Deleting the JTube app removes all of its data from the Apple TV. Synced data in iCloud can be stopped by turning off sync in Settings, or deleted from your iCloud settings.</li>
+  </ul>
 
-  <h2>政策變更</h2>
-  <p>這份政策若有變更，會更新本頁並修改下方的日期。</p>
+  <h2><span class="zh">政策變更</span><span class="en">Changes to this policy</span></h2>
+  <p class="zh">這份政策若有變更，會更新本頁並修改下方的日期。</p>
+  <p class="en">If this policy changes, this page will be updated along with the date below.</p>
 
   <nav>
-    <a href="./">回到 JTube</a>
-    <a href="https://x.com/jimmy_su">聯絡作者（X：@jimmy_su）</a>
+    <a href="./"><span class="zh">回到 JTube</span><span class="en">Back to JTube</span></a>
+    <a href="https://x.com/jimmy_su"><span class="zh">聯絡作者（X：@jimmy_su）</span><span class="en">Contact (X: @jimmy_su)</span></a>
   </nav>
-  <footer>最後更新：2026-11-30</footer>
+  <footer><span class="zh">最後更新：2026-11-30</span><span class="en">Last updated: 2026-11-30</span></footer>
 </main>
 </body>
 </html>

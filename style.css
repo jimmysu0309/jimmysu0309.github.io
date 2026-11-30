@@ -45,3 +45,13 @@ nav { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); fo
 nav a { margin-right: 20px; }
 footer { margin-top: 16px; color: var(--muted); font-size: 0.875rem; }
 code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+
+/* 中英切換（lang.js 設定 html[data-lang]）；沒有 JS 時兩種語言都顯示 */
+html[data-lang="zh"] .en, html[data-lang="en"] .zh { display: none !important; }
+.topbar { display: flex; justify-content: flex-end; margin-bottom: 24px; }
+#lang-toggle {
+  font: inherit; font-size: 0.875rem; color: var(--fg);
+  background: transparent; border: 1px solid var(--line); border-radius: 999px;
+  padding: 4px 14px; cursor: pointer;
+}
+#lang-toggle:hover { border-color: var(--muted); }
