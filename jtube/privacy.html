@@ -27,26 +27,26 @@
     <li><strong>Google 登入憑證</strong>：存在 Apple TV 的鑰匙圈（Keychain），只用來代表你呼叫 YouTube Data API，不會離開這台裝置。</li>
     <li><strong>Gemini API key</strong>：由你自己輸入，存在 Apple TV 的鑰匙圈，只用來呼叫 Google Gemini 翻譯字幕。</li>
     <li><strong>播放歷史、續播位置、已觀賞、忽略的影片、最愛頻道</strong>：存在 Apple TV；若你開啟「iCloud 同步」，會同步到你自己的 iCloud 帳號（由 Apple 保管，開發者無法存取）。</li>
-    <li><strong>字幕與標題的譯文快取、翻譯用量紀錄</strong>：只存在 Apple TV。</li>
+    <li><strong>字幕、標題與影片說明的譯文快取、翻譯用量紀錄、app 設定（例如字幕大小、播放速度、個別影片選用的字幕來源）</strong>：只存在 Apple TV。</li>
   </ul>
   <ul class="en">
     <li><strong>Google sign-in credentials</strong>: stored in the Apple TV Keychain and used only to call the YouTube Data API on your behalf. They never leave the device.</li>
     <li><strong>Gemini API key</strong>: entered by you, stored in the Apple TV Keychain, and used only to call Google Gemini to translate subtitles.</li>
     <li><strong>Watch history, resume positions, watched and ignored videos, favorite channels</strong>: stored on the Apple TV. If you turn on “iCloud Sync”, they are synced to your own iCloud account (held by Apple; the developer has no access).</li>
-    <li><strong>Translation cache for subtitles and titles, translation usage log</strong>: stored only on the Apple TV.</li>
+    <li><strong>Translation cache for subtitles, titles and video descriptions, translation usage log, and app settings (such as subtitle size, playback speed, and the subtitle source chosen for individual videos)</strong>: stored only on the Apple TV.</li>
   </ul>
 
   <h2><span class="zh">直接連線的第三方服務</span><span class="en">Third-party services JTube connects to</span></h2>
   <p class="zh">JTube 由你的 Apple TV 直接連線到下列服務，資料不經過開發者：</p>
   <p class="en">Your Apple TV connects directly to the following services. No data passes through the developer.</p>
   <ul class="zh">
-    <li><strong>YouTube／Google</strong>：Google 登入、YouTube Data API（訂閱、播放清單、搜尋、按讚、管理 JTube 播放清單）、影片內容與縮圖。適用 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a> 與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</li>
-    <li><strong>Google Gemini API</strong>：影片字幕與影片標題的原文會送到 Gemini 翻譯，使用你自己的 API key，適用 Google 的 Gemini API 條款。</li>
+    <li><strong>YouTube／Google</strong>：Google 登入、YouTube Data API（訂閱、播放清單、搜尋、按讚、管理 JTube 播放清單）、影片內容、字幕、留言與縮圖。適用 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a> 與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</li>
+    <li><strong>Google Gemini API</strong>：影片字幕、影片標題、影片說明與留言的原文會送到 Gemini 翻譯，使用你自己的 API key，適用 Google 的 Gemini API 條款。</li>
     <li><strong>open.er-api.com</strong>：取得美元對新台幣匯率，用來顯示翻譯費用；只送出匯率查詢，不含任何個人資料。</li>
   </ul>
   <ul class="en">
-    <li><strong>YouTube / Google</strong>: Google Sign-In, the YouTube Data API (subscriptions, playlists, search, likes, managing the JTube playlist), and video content and thumbnails. Subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
-    <li><strong>Google Gemini API</strong>: the original text of subtitles and video titles is sent to Gemini for translation using your own API key, subject to Google’s Gemini API terms.</li>
+    <li><strong>YouTube / Google</strong>: Google Sign-In, the YouTube Data API (subscriptions, playlists, search, likes, managing the JTube playlist), and video content, captions, comments and thumbnails. Subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+    <li><strong>Google Gemini API</strong>: the original text of subtitles, video titles, video descriptions and comments is sent to Gemini for translation using your own API key, subject to Google’s Gemini API terms.</li>
     <li><strong>open.er-api.com</strong>: fetches the USD-to-TWD exchange rate to display translation costs. Only the rate query is sent, with no personal data.</li>
   </ul>
 
@@ -75,7 +75,7 @@
     <a href="./"><span class="zh">回到 JTube</span><span class="en">Back to JTube</span></a>
     <a href="https://x.com/jimmy_su"><span class="zh">聯絡作者（X：@jimmy_su）</span><span class="en">Contact (X: @jimmy_su)</span></a>
   </nav>
-  <footer><span class="zh">最後更新：2026-11-30</span><span class="en">Last updated: 2026-11-30</span></footer>
+  <footer><span class="zh">最後更新：2026-12-05</span><span class="en">Last updated: 2026-12-05</span></footer>
 </main>
 </body>
 </html>
