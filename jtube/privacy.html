@@ -14,8 +14,8 @@
 
   <header>
     <h1><span class="zh">JTube 隱私權政策</span><span class="en">JTube Privacy Policy</span></h1>
-    <p class="lead zh">簡單說：JTube 沒有自己的伺服器，不收集、不上傳、不分享任何使用者資料。</p>
-    <p class="lead en">In short: JTube has no servers of its own and does not collect, upload or share any user data.</p>
+    <p class="lead zh">簡單說：JTube 沒有自己的伺服器，不收集、不分享任何使用者資料；除非你自己設定，否則也不會把資料上傳到任何地方。</p>
+    <p class="lead en">In short: JTube has no servers of its own and does not collect or share any user data, and it uploads nothing anywhere unless you set that up yourself.</p>
   </header>
 
   <h2><span class="zh">JTube 不收集的資料</span><span class="en">What JTube does not collect</span></h2>
@@ -27,13 +27,17 @@
     <li><strong>Google 登入憑證</strong>：存在 Apple TV 的鑰匙圈（Keychain），只用來代表你呼叫 YouTube Data API，不會離開這台裝置。</li>
     <li><strong>Gemini API key</strong>：由你自己輸入，存在 Apple TV 的鑰匙圈，只用來呼叫 Google Gemini 翻譯字幕。</li>
     <li><strong>播放歷史、續播位置、已觀賞、忽略的影片、最愛頻道</strong>：存在 Apple TV；若你開啟「iCloud 同步」，會同步到你自己的 iCloud 帳號（由 Apple 保管，開發者無法存取）。</li>
-    <li><strong>字幕、標題與影片說明的譯文快取、翻譯用量紀錄、app 設定（例如字幕大小、個別影片選用的字幕來源）</strong>：只存在 Apple TV。</li>
+    <li><strong>字幕、標題與影片說明的譯文快取、app 設定（例如字幕大小、個別影片選用的字幕來源）</strong>：只存在 Apple TV。</li>
+    <li><strong>翻譯用量紀錄</strong>：存在 Apple TV。只有在你連結「跨裝置用量」時，才會上傳到你自己指定的伺服器（見下方）。</li>
+    <li><strong>跨裝置用量的伺服器網址與 token</strong>：由你自己輸入，token 存在 Apple TV 的鑰匙圈，只用來連到那台伺服器。</li>
   </ul>
   <ul class="en">
     <li><strong>Google sign-in credentials</strong>: stored in the Apple TV Keychain and used only to call the YouTube Data API on your behalf. They never leave the device.</li>
     <li><strong>Gemini API key</strong>: entered by you, stored in the Apple TV Keychain, and used only to call Google Gemini to translate subtitles.</li>
     <li><strong>Watch history, resume positions, watched and ignored videos, favorite channels</strong>: stored on the Apple TV. If you turn on “iCloud Sync”, they are synced to your own iCloud account (held by Apple; the developer has no access).</li>
-    <li><strong>Translation cache for subtitles, titles and video descriptions, translation usage log, and app settings (such as subtitle size and the subtitle source chosen for individual videos)</strong>: stored only on the Apple TV.</li>
+    <li><strong>Translation cache for subtitles, titles and video descriptions, and app settings (such as subtitle size and the subtitle source chosen for individual videos)</strong>: stored only on the Apple TV.</li>
+    <li><strong>Translation usage log</strong>: stored on the Apple TV. It is uploaded to a server you specify only if you connect “Cross-device usage” (see below).</li>
+    <li><strong>Server address and token for cross-device usage</strong>: entered by you. The token is stored in the Apple TV Keychain and used only to connect to that server.</li>
   </ul>
 
   <h2><span class="zh">直接連線的第三方服務</span><span class="en">Third-party services JTube connects to</span></h2>
@@ -43,11 +47,13 @@
     <li><strong>YouTube／Google</strong>：Google 登入、YouTube Data API（訂閱、播放清單、搜尋、按讚、管理 JTube 播放清單）、影片內容、字幕、留言與縮圖。適用 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a> 與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</li>
     <li><strong>Google Gemini API</strong>：影片字幕、影片標題、影片說明與留言的原文會送到 Gemini 翻譯，使用你自己的 API key，適用 Google 的 Gemini API 條款。</li>
     <li><strong>open.er-api.com</strong>：取得美元對新台幣匯率，用來顯示翻譯費用；只送出匯率查詢，不含任何個人資料。</li>
+    <li><strong>你自己架設的用量伺服器（選用，預設不連線）</strong>：連結「跨裝置用量」後，JTube 會把翻譯用量紀錄送到你填的伺服器網址：時間、模型、用途、token 數與估算費用；若你開啟「上傳影片標題與網址」，還會送出影片標題與 YouTube 網址。字幕原文、譯文與 Gemini API key 不會送出。伺服器由你自己架設與保管，開發者無法存取。</li>
   </ul>
   <ul class="en">
     <li><strong>YouTube / Google</strong>: Google Sign-In, the YouTube Data API (subscriptions, playlists, search, likes, managing the JTube playlist), and video content, captions, comments and thumbnails. Subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
     <li><strong>Google Gemini API</strong>: the original text of subtitles, video titles, video descriptions and comments is sent to Gemini for translation using your own API key, subject to Google’s Gemini API terms.</li>
     <li><strong>open.er-api.com</strong>: fetches the USD-to-TWD exchange rate to display translation costs. Only the rate query is sent, with no personal data.</li>
+    <li><strong>A usage server you host yourself (optional, off by default)</strong>: after you connect “Cross-device usage”, JTube sends its translation usage log to the server address you entered: time, model, purpose, token counts and estimated cost. If you turn on “Upload video titles and URLs”, video titles and YouTube URLs are sent as well. Subtitle source text, translations and your Gemini API key are never sent. The server is set up and held by you; the developer has no access.</li>
   </ul>
 
   <div class="card">
@@ -60,11 +66,13 @@
     <li>在 JTube「設定」按「登出」，會刪除裝置上的 Google 登入憑證。</li>
     <li>也可以隨時到 <a href="https://myaccount.google.com/permissions">Google 帳戶的第三方存取權</a> 撤銷 JTube 的授權。</li>
     <li>刪除 JTube app 會一併刪除存在 Apple TV 上的所有資料；iCloud 上的同步資料可在「設定」關閉同步，或從 iCloud 設定刪除。</li>
+    <li>在「用量」的「跨裝置用量」按「解除連結」會停止上傳並刪除裝置上的 token；已上傳到你伺服器的紀錄要在那台伺服器上刪除。</li>
   </ul>
   <ul class="en">
     <li>Choosing “Sign Out” in JTube Settings deletes the Google sign-in credentials from the device.</li>
     <li>You can revoke JTube’s access at any time from <a href="https://myaccount.google.com/permissions">third-party access in your Google Account</a>.</li>
     <li>Deleting the JTube app removes all of its data from the Apple TV. Synced data in iCloud can be stopped by turning off sync in Settings, or deleted from your iCloud settings.</li>
+    <li>Choosing “Disconnect” under “Cross-device usage” in the Usage tab stops uploads and deletes the token from the device. Records already uploaded to your server must be deleted on that server.</li>
   </ul>
 
   <h2><span class="zh">政策變更</span><span class="en">Changes to this policy</span></h2>
@@ -75,7 +83,7 @@
     <a href="./"><span class="zh">回到 JTube</span><span class="en">Back to JTube</span></a>
     <a href="https://x.com/jimmy_su"><span class="zh">聯絡作者（X：@jimmy_su）</span><span class="en">Contact (X: @jimmy_su)</span></a>
   </nav>
-  <footer><span class="zh">最後更新：2026-12-05</span><span class="en">Last updated: 2026-12-05</span></footer>
+  <footer><span class="zh">最後更新：2026-12-26</span><span class="en">Last updated: 2026-12-26</span></footer>
 </main>
 </body>
 </html>
